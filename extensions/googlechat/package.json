@@ -8,7 +8,7 @@
     "google-auth-library": "^10.5.0"
   },
   "devDependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "peerDependencies": {
     "@apilium/mayros": ">=0.1.0"

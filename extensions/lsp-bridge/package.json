@@ -4,7 +4,7 @@
   "description": "Cortex-backed language server bridge for Mayros — hover, diagnostics, go-to-definition",
   "type": "module",
   "dependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "mayros": {
     "extensions": [

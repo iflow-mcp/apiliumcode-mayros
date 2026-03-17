@@ -11,7 +11,7 @@
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "mayros": {
     "extensions": [

@@ -5,7 +5,7 @@
   "description": "Mayros iMessage channel plugin",
   "type": "module",
   "devDependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "mayros": {
     "extensions": [

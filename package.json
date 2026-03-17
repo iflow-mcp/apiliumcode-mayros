@@ -1,5 +1,5 @@
 {
-  "name": "@apilium/mayros",
+  "name": "@iflow-mcp/apiliumcode-mayros",
   "version": "0.2.1",
   "description": "Multi-channel AI agent framework with knowledge graph, MCP support, and coding CLI",
   "keywords": [
@@ -28,7 +28,7 @@
     "url": "git+https://github.com/ApiliumCode/mayros.git"
   },
   "bin": {
-    "mayros": "mayros.mjs"
+    "iflow-mcp_apiliumcode-mayros": "mayros.mjs"
   },
   "directories": {
     "doc": "docs",
@@ -178,7 +178,7 @@
     "@sinclair/typebox": "0.34.48",
     "@slack/bolt": "^4.6.0",
     "@slack/web-api": "^7.14.1",
-    "@whiskeysockets/baileys": "7.0.0-rc.9",
+    "@whiskeysockets/baileys": "6.6.0",
     "ajv": "^8.18.0",
     "chalk": "^5.6.2",
     "chokidar": "^5.0.0",

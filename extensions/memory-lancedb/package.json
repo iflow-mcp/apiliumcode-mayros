@@ -10,7 +10,7 @@
     "openai": "^6.22.0"
   },
   "devDependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "mayros": {
     "extensions": [

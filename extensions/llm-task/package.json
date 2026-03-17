@@ -5,7 +5,7 @@
   "description": "Mayros JSON-only LLM task plugin",
   "type": "module",
   "devDependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "mayros": {
     "extensions": [

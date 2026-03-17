@@ -5,7 +5,7 @@
   "description": "Mayros core memory search plugin",
   "type": "module",
   "devDependencies": {
-    "@apilium/mayros": "workspace:*"
+    "@iflow-mcp/apiliumcode-mayros": "workspace:*"
   },
   "peerDependencies": {
     "@apilium/mayros": ">=0.1.0"
